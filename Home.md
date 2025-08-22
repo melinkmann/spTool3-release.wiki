@@ -18,3 +18,4 @@ Available at: https://www.icpms.com/files/publications/2023_Elinkmann_JAAS.pdf <
 
 ***
 Matthias Elinkmann
+<img width="1920" height="120" alt="Bild1" src="https://github.com/user-attachments/assets/9ee0553a-ed71-4b2c-aa71-99c006845925" />
