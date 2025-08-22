@@ -1,12 +1,12 @@
 # <img width="53" height="50" alt="20240418_symbol" src="https://github.com/user-attachments/assets/ed5ca55e-35ed-42b4-a225-273b7f2ff93d" /> Single particle tool - spTool
 
-spTool provides a java-based graphical user interface platform for the analysis of single event masss spectrometry data.
+spTool provides a java-based graphical user interface platform for the analysis of single event mass spectrometry data.
 
-## Applications in inductively coupled plasma-mass spectreometry (ICP-MS)
+## Applications in inductively coupled plasma-mass spectrometry (ICP-MS)
 Single event ICP-MS including
-- single particle ICP-MS (spICP-MS)
-- single cell ICP-MS (scICP-MS)
-- laser ablation single particle ICP-MS (LA-spICP-MS)
+- Single particle ICP-MS (spICP-MS)
+- Single cell ICP-MS (scICP-MS)
+- Laser ablation single particle ICP-MS (LA-spICP-MS)
 
 ## Related publications
 ### Single event detection statistics
