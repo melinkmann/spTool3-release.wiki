@@ -9,7 +9,7 @@ Single event ICP-MS including
 - Laser ablation single particle ICP-MS (LA-spICP-MS)
 
 ## Related publications
-### Single event detection statistics
+### 1. Single event detection statistics
 _Improving detection thresholds and robust event filtering in single-particle and single-cell ICP-MS analysis_ <br><br>
 J. Anal. At. Spectrom., 2023,38, 2607-2618 <br>
 https://doi.org/10.1039/D3JA00292F <br>
