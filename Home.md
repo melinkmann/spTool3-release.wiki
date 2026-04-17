@@ -15,6 +15,14 @@ J. Anal. At. Spectrom., 2023,38, 2607-2618 <br>
 https://doi.org/10.1039/D3JA00292F <br>
 Available at: https://www.icpms.com/files/publications/2023_Elinkmann_JAAS.pdf <br><br>
 <img width="242" height="189" alt="image" src="https://github.com/user-attachments/assets/7d40d87c-4291-4dee-88df-b94d9eb7a267" />
+***
+
+### 2. Multi-particle event filter
+_Investigation and Correction of Size-Dependent Transport Efficiencies of Microparticles in SP ICP-MS Analysis_ <br><br>
+Talanta <br>
+https://doi.org/10.1016/j.talanta.2026.129835 <br>
+<img width="434" height="200" alt="GA_as_online" src="https://github.com/user-attachments/assets/92e08f23-d8ba-4b09-8922-f6dc0ce1e623" />
 
 ***
 Matthias Elinkmann
+
