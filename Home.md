@@ -22,7 +22,16 @@ _Investigation and Correction of Size-Dependent Transport Efficiencies of Microp
 Talanta <br>
 https://doi.org/10.1016/j.talanta.2026.129835 <br>
 <img width="434" height="200" alt="GA_as_online" src="https://github.com/user-attachments/assets/92e08f23-d8ba-4b09-8922-f6dc0ce1e623" />
+***
+
+### 3. In-silico spICP-MS data generator
+_spTool: An interactive software to generate and navigate in-silico single particle data from ICP-QMS and ICP-TOFMS instruments_ <br><br>
+chemrxiv<br>
+https://doi.org/10.26434/chemrxiv.15004857/v1 <br>
+<img width="346" height="182" alt="GA_v3" src="https://github.com/user-attachments/assets/98da42a9-5d6e-4172-bc78-71c964cc9705" />
 
 ***
+
+
 Matthias Elinkmann
 
